@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformá Tu Espacio Terapéutico | Dige - Propuesta Digital 360</title>
+    <meta name="description" content="De tener solo Instagram a construir un ecosistema digital que trabaja 24/7 por tu espacio terapéutico">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4 {
+            font-family: 'Outfit', sans-serif;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <span class="text-2xl font-bold gradient-text">Dige Espacio Terapéutico</span>
+                </div>
+                <a href="#propuesta" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-lg font-semibold transition-all transform hover:scale-105">
+                    Ver Propuesta
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-32 pb-20 px-4 gradient-bg text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-20 left-10 w-72 h-72 bg-white rounded-full blur-3xl floating"></div>
+            <div class="absolute bottom-20 right-10 w-96 h-96 bg-white rounded-full blur-3xl floating" style="animation-delay: 2s;"></div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto text-center relative z-10">
+            <div class="inline-block bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-semibold mb-6">
+                🚀 Propuesta Exclusiva para Dige
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+                De tener solo Instagram a construir un<br>
+                <span class="text-yellow-300">ecosistema digital que trabaja 24/7</span><br>
+                por tu espacio terapéutico
+            </h1>
+            
+            <p class="text-xl md:text-2xl mb-10 text-purple-100 max-w-3xl mx-auto">
+                Convertí tu presencia digital en una máquina de captación de pacientes, autoridad profesional y comunicación automatizada.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#propuesta" class="bg-white text-purple-600 px-8 py-4 rounded-lg font-bold text-lg hover:bg-yellow-300 hover:text-purple-900 transition-all transform hover:scale-105 shadow-xl">
+                    Quiero Escalar Mi Espacio 🎯
+                </a>
+                <a href="#ecosistema" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white hover:text-purple-600 transition-all">
+                    Ver Cómo Funciona
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- El Problema Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-purple-600 font-bold uppercase tracking-wide text-sm">El Diagnóstico</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">¿Te suena familiar esto?</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Tu espacio terapéutico tiene potencial, pero la realidad digital te está frenando
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg fade-in">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-4">❌</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Dependencia total de Instagram</h3>
+                            <p class="text-gray-700">Un cambio de algoritmo y tu alcance desaparece. No tenés control sobre tu audiencia.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg fade-in">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-4">❌</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Respondiendo lo mismo 1000 veces</h3>
+                            <p class="text-gray-700">Perdés horas en DMs respondiendo horarios, precios y modalidades manualmente.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg fade-in">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-4">❌</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">Cero autoridad digital verificable</h3>
+                            <p class="text-gray-700">Sin presencia en YouTube o web profesional, competís en desventaja con otros espacios.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-red-50 border-l-4 border-red-500 p-6 rounded-lg fade-in">
+                    <div class="flex items-start">
+                        <span class="text-3xl mr-4">❌</span>
+                        <div>
+                            <h3 class="font-bold text-lg mb-2">No podés nutrir la relación con leads</h3>
+                            <p class="text-gray-700">Alguien te pregunta hoy, no puede arrancar enseguida, y desaparece para siempre.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center bg-gradient-to-r from-purple-100 to-pink-100 p-8 rounded-xl fade-in">
+                <p class="text-2xl font-bold text-gray-800">
+                    El problema no es tu servicio terapéutico.<br>
+                    <span class="gradient-text">Es tu sistema digital.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ecosistema Digital 360 -->
+    <section id="ecosistema" class="py-20 px-4 bg-gradient-to-br from-purple-50 to-pink-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-purple-600 font-bold uppercase tracking-wide text-sm">La Solución</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">Ecosistema Digital 360° para Salud Mental</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Un sistema completo que trabaja por vos mientras te enfocás en lo que mejor hacés: acompañar procesos terapéuticos
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all fade-in transform hover:-translate-y-2">
+                    <div class="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">🌐</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">1. Web Profesional + Landing de Alta Conversión</h3>
+                    <p class="text-gray-600 mb-4">
+                        Sitio web moderno que transmite confianza, con diseño psicológicamente optimizado para salud mental.
+                    </p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Formularios de contacto inteligentes</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Diseño responsive y carga ultra-rápida</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>SEO optimizado para búsquedas locales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Integración con calendario de turnos</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all fade-in transform hover:-translate-y-2">
+                    <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">📹</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">2. Canal YouTube - Autoridad en Salud Mental</h3>
+                    <p class="text-gray-600 mb-4">
+                        Estrategia de contenido educativo para posicionarte como referente y captar pacientes ideales.
+                    </p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Plan de contenidos (12 videos iniciales)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Optimización SEO de títulos y descripciones</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>CTAs estratégicos hacia tu web/agenda</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Tráfico orgánico a largo plazo</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all fade-in transform hover:-translate-y-2">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">🤖</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">3. Automatización Inteligente en Redes</h3>
+                    <p class="text-gray-600 mb-4">
+                        IA que responde consultas frecuentes en Instagram/WhatsApp, liberando tu tiempo.
+                    </p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Chatbot entrenado con tus FAQs</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Respuestas instantáneas 24/7</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Derivación a humano en casos complejos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Captura automática de leads calificados</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Pilar 4 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all fade-in transform hover:-translate-y-2">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-6">
+                        <span class="text-3xl">📧</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4">4. Email Marketing - Boletines que Nutren</h3>
+                    <p class="text-gray-600 mb-4">
+                        Base de datos propia con comunicación sistemática para convertir interesados en pacientes.
+                    </p>
+                    <ul class="space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Secuencias de bienvenida automatizadas</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Newsletter educativo mensual</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Segmentación por intereses/necesidades</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-green-500 mr-2">✓</span>
+                            <span>Medición de apertura y engagement</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Beneficios Cuantificables -->
+    <section class="py-20 px-4 bg-white">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-purple-600 font-bold uppercase tracking-wide text-sm">Impacto Real</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">Lo que vas a lograr</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center fade-in">
+                    <div class="bg-purple-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">⏰</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">15+ horas</h3>
+                    <p class="text-gray-600">recuperadas cada semana que hoy perdés en tareas manuales</p>
+                </div>
+
+                <div class="text-center fade-in">
+                    <div class="bg-green-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">📈</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">80%</h3>
+                    <p class="text-gray-600">de consultas respondidas automáticamente por IA entrenada</p>
+                </div>
+
+                <div class="text-center fade-in">
+                    <div class="bg-blue-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">💰</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">24/7</h3>
+                    <p class="text-gray-600">sistema trabajando mientras atendés pacientes o descansás</p>
+                </div>
+
+                <div class="text-center fade-in">
+                    <div class="bg-yellow-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">🎯</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">Base propia</h3>
+                    <p class="text-gray-600">de datos que crece automáticamente, sin depender de algoritmos</p>
+                </div>
+
+                <div class="text-center fade-in">
+                    <div class="bg-pink-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">👥</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">Mejor UX</h3>
+                    <p class="text-gray-600">respuestas instantáneas mejoran la experiencia del paciente</p>
+                </div>
+
+                <div class="text-center fade-in">
+                    <div class="bg-indigo-100 w-20 h-20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-4xl">📊</span>
+                    </div>
+                    <h3 class="text-3xl font-bold mb-2 gradient-text">Decisiones</h3>
+                    <p class="text-gray-600">con datos reales sobre qué funciona y qué no</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proceso en 4 Pasos -->
+    <section class="py-20 px-4 bg-gradient-to-br from-gray-50 to-purple-50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <span class="text-purple-600 font-bold uppercase tracking-wide text-sm">Metodología</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">Cómo lo hacemos realidad</h2>
+                <p class="text-xl text-gray-600">De cero a ecosistema completo en 5 semanas</p>
+            </div>
+
+            <div class="relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 bg-purple-300 h-full"></div>
+
+                <!-- Step 1 -->
+                <div class="mb-12 md:flex items-center fade-in">
+                    <div class="md:w-5/12 md:text-right md:pr-8 mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">1. Diagnóstico Digital (Semana 1)</h3>
+                        <p class="text-gray-600">Analizamos tu situación actual, definimos objetivos y diseñamos la estrategia personalizada.</p>
+                    </div>
+                    <div class="md:w-2/12 flex justify-center">
+                        <div class="bg-purple-600 text-white w-16 h-16 rounded-full flex items-center justify-center font-bold text-2xl shadow-lg">1</div>
+                    </div>
+                    <div class="md:w-5/12"></div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="mb-12 md:flex items-center fade-in">
+                    <div class="md:w-5/12"></div>
+                    <div class="md:w-2/12 flex justify-center">
+                        <div class="bg-purple-600 text-white w-16 h-16 rounded-full flex items-center justify-center font-bold text-2xl shadow-lg">2</div>
+                    </div>
+                    <div class="md:w-5/12 md:pl-8 mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">2. Construcción del Ecosistema (Semanas 2-3)</h3>
+                        <p class="text-gray-600">Desarrollo de web, landing, estructura de contenido para YouTube y configuración de herramientas.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="mb-12 md:flex items-center fade-in">
+                    <div class="md:w-5/12 md:text-right md:pr-8 mb-4 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-2">3. Automatización e Integración (Semana 4)</h3>
+                        <p class="text-gray-600">Entrenamiento de IA, conexión de plataformas, configuración de email marketing y pruebas.</p>
+                    </div>
+                    <div class="md:w-2/12 flex justify-center">
+                        <div class="bg-purple-600 text-white w-16 h-16 rounded-full flex items-center justify-center font-bold text-2xl shadow-lg">3</div>
+                    </div>
+                    <div class="md:w-5/12"></div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="md:flex items-center fade-in">
+                    <div class="md:w-5/12"></div>
+                    <div class="md:w-2/12 flex justify-center">
+                        <div class="bg-purple-600 text-white w-16 h-16 rounded-full flex items-center justify-center font-bold text-2xl shadow-lg">4</div>
+                    </div>
+                    <div class="md:w-5/12 md:pl-8">
+                        <h3 class="text-2xl font-bold mb-2">4. Lanzamiento + Optimización (Semana 5+)</h3>
+                        <p class="text-gray-600">Todo en marcha. Medimos resultados, ajustamos estrategia y optimizamos conversiones continuamente.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Propuesta de Inversión -->
+    <section id="propuesta" class="py-20 px-4 bg-white">
+        <div class="max-w-4xl mx-auto">
+            <div class="text-center mb-12 fade-in">
+                <span class="text-purple-600 font-bold uppercase tracking-wide text-sm">Inversión</span>
+                <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">Paquete Ecosistema 360° Todo Incluido</h2>
+            </div>
+
+            <div class="bg-gradient-to-br from-purple-600 to-purple-800 text-white rounded-3xl shadow-2xl overflow-hidden fade-in">
+                <div class="p-8 md:p-12">
+                    <div class="text-center mb-8">
+                        <p class="text-purple-200 text-lg mb-2">Valor total del ecosistema completo</p>
+                        <div class="text-6xl font-bold mb-2">USD $2,500</div>
+                        <p class="text-purple-200">o equivalente en pesos argentinos</p>
+                    </div>
+
+                    <div class="bg-white/10 backdrop-blur rounded-2xl p-6 mb-8">
+                        <h3 class="text-2xl font-bold mb-4">✨ Incluye absolutamente todo:</h3>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Sitio web profesional completo</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Landing page de conversión</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Estrategia de contenido YouTube</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Chatbot IA entrenado</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Sistema email marketing</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Hosting profesional 1 año</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Capacitación en uso del sistema</span>
+                            </div>
+                            <div class="flex items-start">
+                                <span class="text-yellow-300 mr-2">✓</span>
+                                <span>Soporte técnico 3 meses</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-yellow-400 text-purple-900 rounded-xl p-6 mb-8">
+                        <p class="text-center font-bold text-lg">
+                            🎁 BONUS: Si cerramos antes del 15/02, incluimos optimización SEO avanzada (valor $400) sin cargo
+                        </p>
+                    </div>
+
+                    <div class="text-center">
+                        <a href="#contacto" class="inline-block bg-yellow-400 hover:bg-yellow-300 text-purple-900 px-10 py-5 rounded-xl font-bold text-xl transition-all transform hover:scale-105 shadow-xl">
+                            Quiero Este Ecosistema Ahora 🚀
+                        </a>
+                        <p class="text-purple-200 mt-4 text-sm">Plazos de pago disponibles | Garantía de satisfacción 30 días</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 grid md:grid-cols-3 gap-6">
+                <div class="bg-green-50 border border-green-200 rounded-xl p-6 text-center fade-in">
+                    <span class="text-3xl mb-2 block">🛡️</span>
+                    <h4 class="font-bold mb-2">Garantía Total</h4>
+                    <p class="text-sm text-gray-600">Si no estás satisfecho en 30 días, te devolvemos el 100%</p>
+                </div>
+                <div class="bg-blue-50 border border-blue-200 rounded-xl p-6 text-center fade-in">
+                    <span class="text-3xl mb-2 block">💳</span>
+                    <h4 class="font-bold mb-2">Pagos Flexibles</h4>
+                    <p class="text-sm text-gray-600">Opciones de financiación disponibles según tu flujo</p>
+                </div>
+                <div class="bg-purple-50 border border-purple-200 rounded-xl p-6 text-center fade-in">
+                    <span class="text-3xl mb-2 block">🤝</span>
+                    <h4 class="font-bold mb-2">Acompañamiento</h4>
+                    <p class="text-sm text-gray-600">No te dejamos solo después del lanzamiento</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre M Digital -->
+    <section class="py-20 px-4 bg-gradient-to-br from-gray-900 to-purple-900 text-white">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <span class="text-purple-300 font-bold uppercase tracking-wide text-sm">Quién Está Detrás</span>
+            <h2 class="text-4xl md:text-5xl font-bold mt-4 mb-6">M Digital - Especialistas en Salud Mental</h2>
+            
+            <p class="text-xl text-purple-100 mb-6">
+                No somos una agencia genérica de marketing. Somos estrategas de transformación digital especializados en el sector de salud mental y bienestar.
+            </p>
+            
+            <p class="text-lg text-purple-200 mb-8">
+                Trabajamos con organizaciones como <strong>Fundación Habilidades para el Cambio</strong> (organización nacional de apoyo psicológico) y profesionales del sector, entendiendo las necesidades específicas de comunicar con empatía, construir confianza y escalar servicios terapéuticos sin perder la esencia humana.
+            </p>
+
+            <div class="bg-white/10 backdrop-blur rounded-2xl p-8 mb-8">
+                <p class="text-2xl font-bold mb-4">Nuestra filosofía</p>
+                <p class="text-purple-100 text-lg">
+                    "No implementamos tecnología por implementar. Diseñamos sistemas que liberan tiempo para que profesionales de la salud mental se enfoquen en lo único que realmente importa: <span class="text-yellow-300 font-bold">acompañar procesos de transformación humana.</span>"
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section id="contacto" class="py-20 px-4 gradient-bg text-white">
+        <div class="max-w-3xl mx-auto text-center fade-in">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                ¿Listo para dejar de depender solo de Instagram?
+            </h2>
+            <p class="text-xl mb-10 text-purple-100">
+                Agendá una llamada estratégica de 30 minutos. Sin compromiso. Analizamos tu situación y te mostramos cómo el ecosistema digital puede multiplicar tu alcance.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                <a href="https://calendly.com/tu-usuario" target="_blank" class="bg-white text-purple-600 px-10 py-5 rounded-lg font-bold text-lg hover:bg-yellow-300 hover:text-purple-900 transition-all transform hover:scale-105 shadow-xl">
+                    📅 Agendar Llamada Estratégica
+                </a>
+                <a href="https://wa.me/5493874060702?text=Hola!%20Quiero%20info%20sobre%20el%20Ecosistema%20Digital%20para%20Dige" target="_blank" class="bg-transparent border-2 border-white text-white px-10 py-5 rounded-lg font-bold text-lg hover:bg-white hover:text-purple-600 transition-all">
+                    💬 Consultar por WhatsApp
+                </a>
+            </div>
+
+            <p class="text-purple-200 text-sm">
+                O escribinos a: <a href="mailto:contacto@mdigital.com" class="underline hover:text-white">contacto@mdigital.com</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4">M Digital</h3>
+                    <p class="text-sm">Transformación digital con IA y automatización para profesionales de salud mental.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4">Enlaces</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#propuesta" class="hover:text-white transition">Propuesta</a></li>
+                        <li><a href="#ecosistema" class="hover:text-white transition">Ecosistema 360°</a></li>
+                        <li><a href="#contacto" class="hover:text-white transition">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold text-lg mb-4">Redes Sociales</h3>
+                    <div class="flex gap-4">
+                        <a href="https://instagram.com/bennimatias" target="_blank" class="hover:text-white transition">Instagram</a>
+                        <a href="https://linkedin.com/in/bennimatias" target="_blank" class="hover:text-white transition">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>© 2025 M Digital - Matías Benni. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Intersection Observer para animaciones fade-in
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
